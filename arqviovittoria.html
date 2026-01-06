@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Livro by alex</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Comic Sans MS';
+      background-color: #fefefe;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .portada {
+      width: 400px;
+      height: 600px;
+      background: repeating-linear-gradient(
+        0deg,
+        #d4ecff,
+        #d4ecff 30px,
+        #ffffff 30px,
+        #ffffff 60px
+      );
+      border: 10px solid #ffccdd;
+      border-left: 60px solid #ffccdd;
+      border-radius: 20px;
+      position: relative;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      cursor: pointer;
+    }
+    .titulo {
+      font-size: 2.5em;
+      color: #ff80aa;
+      font-weight: bold;
+      text-align: center;
+      letter-spacing: 4px;
+      margin-top: 10px;
+    }
+    .titulo span {
+      display: inline-block;
+      background-color: #ffe4f0;
+      border-radius: 10px;
+      padding: 5px 10px;
+      margin: 0 3px;
+      transform: rotate(-5deg);
+    }
+    .imagen {
+      width: 100px;
+      margin: 15px auto;
+      display: block;
+    }
+    .etiqueta {
+      width: 80%;
+      height: 50px;
+      margin: 20px auto;
+      border: 2px solid pink;
+      border-radius: 10px;
+      background-color: white;
+      line-height: 50px;
+      font-size: 1.1em;
+      color: #ff66aa;
+      text-align: center;
+    }
+    .decoracion {
+      position: absolute;
+      font-size: 2em;
+    }
+    .corazon {
+      color: #ff99cc;
+    }
+    .estrella {
+      color: #aeefff;
+    }
+    .inferior {
+      position: absolute;
+      bottom: 20px;
+      right: 30px;
+      font-size: 0.9em;
+      color: #f199c9;
+    }
+    #paginaInterior {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: #ffffff;
+      z-index: 10;
+      display: none;
+      justify-content: center;
+      align-items: center;
+    }
+    .cuaderno-abierto {
+      display: flex;
+      width: 800px;
+      height: 600px;
+      box-shadow: 0px 20px 30px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .hoja {
+      width: 400px;
+      height: 600px;
+      background: repeating-linear-gradient(
+        to bottom,
+        #fff,
+        #fff 25px,
+        #ffc0cb4d 25px,
+        #ffc0cb4d 26px
+      );
+      border-left: 8px solid #ffb6d9;
+      border-right: 8px solid #ffb6d9;
+      padding: 30px;
+      font-size: 1em;
+      color: #555;
+      overflow-y: auto;
+    }
+    .hoja h2 {
+      color: #ff69b4;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    .cerrar {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      background-color: white;
+      color: #ff69b4;
+      border: 2px solid pink;
+      border-radius: 10px;
+      padding: 8px 16px;
+      font-size: 1em;
+      cursor: pointer;
+      z-index: 20;
+    }
+    @media (max-width: 850px) {
+      .cuaderno-abierto {
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+      }
+      .hoja {
+        width: 100%;
+        height: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="portada" id="portada" onclick="abrirCuaderno()">
+    <div class="titulo">
+      <span>V</span><span>I</span><span>V</span><span>I</span> BOOK
+    </div>
+    <img class="imagen" src="https://pngimg.com/uploads/hello_kitty/hello_kitty_PNG20.png" alt="Peluche Kawaii">
+    <div class="etiqueta">DEDICADO A ViTTORIA</div>
+    <img class="imagen" src="https://pngimg.com/uploads/hello_kitty/hello_kitty_PNG43.png" alt="Sundae Kawaii">
+    <div class="decoracion corazon" style="top: 20px; left: 80px;">❤</div>
+    <div class="decoracion estrella" style="top: 50px; right: 50px;">★</div>
+    <div class="decoracion estrella" style="bottom: 80px; left: 40px;">★</div>
+    <div class="decoracion corazon" style="bottom: 60px; right: 80px;">❤</div>
+    <div class="inferior">escrito por alex</div>
+  </div>
+  <div id="paginaInterior">
+    <button class="fechar" onclick="cerrarCuaderno()">✿ fechar</button>
+  <div class="caderno-aberto">
+  <div class="hoja">
+    <h2>✧ Querida Vittoria ✧</h2>
+    </p> Confesso que pra mim você se tornou muito especial, uma garota que me faz rir, me faz chorar, me estressa e acima de tudo eu sei que me ama. Você me faz te amar também. Obrigado por sua presença na minha vida, você é incrível!</p
+
+          style="width: 70px; border: 4px solid #aeefff; border-radius: 15px; margin: 15px 10px;">
+    <img src="https://acortar.link/pE1n8x" 
+         style="width: 70px; border: 4px solid #aeefff; border-radius: 15px; margin: 15px 10px;">
+    <img src="https://acortar.link/SisbOM" 
+         style="width: 60px; border: 4px solid #ffd6ec; border-radius: 50%; margin: 15px 10px;">
+    <h2>Você é magia!</h2> 
+  </div>
+  <div class="hoja"> 
+    <h2>✧ Você é especial ✧</h2> 
+    <p>Ela não aparece — ela é invocada.
+O tarot se curva quando seus dedos passam,
+e o roxo se acende ao redor dela
+como um selo de proteção e beleza.
+
+As aves a reconhecem como guardiã do ar,
+pousam no silêncio só pra escutar sua aura.
+Há magia nos seus gestos mais simples,
+feitiços sutis disfarçados de riso.
+
+Nada nela é acaso.
+Nem o olhar, nem o encanto,
+nem o jeito que o destino
+insiste em apontar seu nome
+sem nunca precisar dizê-lo.</p>
+    <img src="https://acortar.link/IrdeIN" 
+         style="width: 70px; border: 4px solid #ffe4f0; border-radius: 15px; margin: 15px 10px;">
+    <img src="https://n9.cl/735yy" 
+         style="width: 65px; border: 4px solid #ffccdd; border-radius: 15px; margin: 15px 10px;">
+    <img src="https://n9.cl/jzp6j" 
+         style="width: 65px; border: 4px solid #b8e0ff; border-radius: 15px; margin: 15px 10px;">
+    <p>Ela cheira a incenso e destino.
+O roxo a envolve como um feitiço antigo,
+aves cruzam o céu quando ela pensa,
+e o tarot sorri —
+porque algumas magias não se lançam,
+apenas nascem.
+<p> Obrigado por tudo minha cartomante favorita </p>
+<p> Com carinho,</p>
+<p> Alexander.</p>
+  </div>
+</div>
+  <script>
+    function abrirCuaderno() {
+      document.getElementById('portada').style.display = 'none';
+      document.getElementById('paginaInterior').style.display = 'flex';
+    }
+    function cerrarCuaderno() {
+      document.getElementById('paginaInterior').style.display = 'none';
+      document.getElementById('portada').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
